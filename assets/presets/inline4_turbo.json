@@ -1,0 +1,46 @@
+{
+    "name": "Inline-4 Turbo (EVO)",
+    "cylinder_count": 4,
+    "displacement_cc": 1998,
+    "bore_mm": 86.0,
+    "stroke_mm": 86.0,
+    "compression_ratio": 8.8,
+
+    "redline_rpm": 8000,
+    "idle_rpm": 850,
+    "peak_torque_nm": 407,
+    "peak_torque_rpm": 4400,
+    "peak_hp": 291,
+    "peak_hp_rpm": 6500,
+
+    "bank_angle_deg": 0.0,
+    "firing_angles_deg": [0, 180, 360, 540],
+    "firing_order": [1, 3, 4, 2],
+
+    "exhaust_volume": 0.9,
+    "intake_volume": 0.4,
+    "mechanical_noise": 0.3,
+    "impulse_response_file": "assets/impulse_responses/procedural/straight_pipe.wav",
+
+    "is_diesel": false,
+    "combustion_noise": 0.2,
+
+    "forced_induction_type": 1,
+    "max_boost_psi": 22.0,
+    "turbo_lag_seconds": 0.8,
+    "sc_ratio": 0.0,
+
+    "gear_ratios": [3.083, 1.944, 1.434, 1.1, 0.868, 0.725],
+    "final_drive_ratio": 4.529,
+    "tire_radius_m": 0.326,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.7,
+    "crackle_rpm_threshold": 3000,
+    "overrun_fuel_cut_delay_ms": 50,
+    "crackle_sample_set": "hard",
+
+    "exhaust_position_rear_m": 2.5,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.0
+}

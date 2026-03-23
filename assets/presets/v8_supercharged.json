@@ -1,0 +1,46 @@
+{
+    "name": "V8 Supercharged (Hellcat)",
+    "cylinder_count": 8,
+    "displacement_cc": 6166,
+    "bore_mm": 103.4,
+    "stroke_mm": 91.4,
+    "compression_ratio": 9.5,
+
+    "redline_rpm": 6500,
+    "idle_rpm": 700,
+    "peak_torque_nm": 881,
+    "peak_torque_rpm": 4000,
+    "peak_hp": 717,
+    "peak_hp_rpm": 6000,
+
+    "bank_angle_deg": 90.0,
+    "firing_angles_deg": [0, 90, 270, 360, 450, 540, 630, 720],
+    "firing_order": [1, 8, 4, 3, 6, 5, 7, 2],
+
+    "exhaust_volume": 1.0,
+    "intake_volume": 0.3,
+    "mechanical_noise": 0.2,
+    "impulse_response_file": "assets/impulse_responses/procedural/sports_exhaust.wav",
+
+    "is_diesel": false,
+    "combustion_noise": 0.5,
+
+    "forced_induction_type": 2,
+    "max_boost_psi": 12.0,
+    "turbo_lag_seconds": 0.0,
+    "sc_ratio": 2.36,
+
+    "gear_ratios": [4.71, 3.14, 2.1, 1.67, 1.29, 1.0],
+    "final_drive_ratio": 3.09,
+    "tire_radius_m": 0.345,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.6,
+    "crackle_rpm_threshold": 3000,
+    "overrun_fuel_cut_delay_ms": 50,
+    "crackle_sample_set": "hard",
+
+    "exhaust_position_rear_m": 2.0,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.5
+}

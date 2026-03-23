@@ -1,0 +1,46 @@
+{
+    "name": "V12 NA (Ferrari 812)",
+    "cylinder_count": 12,
+    "displacement_cc": 6496,
+    "bore_mm": 94.0,
+    "stroke_mm": 78.0,
+    "compression_ratio": 13.6,
+
+    "redline_rpm": 9000,
+    "idle_rpm": 800,
+    "peak_torque_nm": 718,
+    "peak_torque_rpm": 7000,
+    "peak_hp": 789,
+    "peak_hp_rpm": 8500,
+
+    "bank_angle_deg": 60.0,
+    "firing_angles_deg": [0, 60, 120, 180, 240, 300, 360, 420, 480, 540, 600, 660],
+    "firing_order": [1, 7, 5, 11, 3, 9, 6, 12, 2, 8, 4, 10],
+
+    "exhaust_volume": 0.85,
+    "intake_volume": 0.4,
+    "mechanical_noise": 0.2,
+    "impulse_response_file": "assets/impulse_responses/procedural/stock_muffled.wav",
+
+    "is_diesel": false,
+    "combustion_noise": 0.5,
+
+    "forced_induction_type": 0,
+    "max_boost_psi": 0.0,
+    "turbo_lag_seconds": 0.0,
+    "sc_ratio": 0.0,
+
+    "gear_ratios": [3.29, 2.16, 1.61, 1.27, 1.03, 0.84, 0.69],
+    "final_drive_ratio": 3.24,
+    "tire_radius_m": 0.34,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.4,
+    "crackle_rpm_threshold": 3000,
+    "overrun_fuel_cut_delay_ms": 50,
+    "crackle_sample_set": "soft",
+
+    "exhaust_position_rear_m": 2.0,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.5
+}

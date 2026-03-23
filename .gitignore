@@ -1,0 +1,45 @@
+# Build
+build/
+cmake-build-*/
+CMakeUserPresets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled objects
+*.o
+*.a
+*.so
+*.dylib
+
+# Binaries
+engine-sound-sim
+
+# WAV recordings (can be large)
+assets/recordings/*.wav
+
+# Impulse response recordings (large audio files)
+assets/impulse_responses/real/*.wav
+
+# Crackle sample recordings
+assets/crackle_samples/*.wav
+
+# Generated procedural IRs
+assets/impulse_responses/procedural/*.wav
+
+# Fonts (system-copied, not distributable)
+assets/fonts/*.ttf
+assets/fonts/*.otf
+
+# Reference engine-sim source (large, external)
+engine-sim/
+
+# Misc
+*.log
+*.tmp
+compile_commands.json

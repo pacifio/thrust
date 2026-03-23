@@ -1,0 +1,46 @@
+{
+    "name": "Inline-6 Turbo (2JZ-GTE)",
+    "cylinder_count": 6,
+    "displacement_cc": 2997,
+    "bore_mm": 86.0,
+    "stroke_mm": 86.0,
+    "compression_ratio": 8.5,
+
+    "redline_rpm": 7800,
+    "idle_rpm": 800,
+    "peak_torque_nm": 451,
+    "peak_torque_rpm": 3600,
+    "peak_hp": 321,
+    "peak_hp_rpm": 5600,
+
+    "bank_angle_deg": 0.0,
+    "firing_angles_deg": [0, 120, 240, 360, 480, 600],
+    "firing_order": [1, 5, 3, 6, 2, 4],
+
+    "exhaust_volume": 0.85,
+    "intake_volume": 0.4,
+    "mechanical_noise": 0.25,
+    "impulse_response_file": "assets/impulse_responses/procedural/straight_pipe.wav",
+
+    "is_diesel": false,
+    "combustion_noise": 0.3,
+
+    "forced_induction_type": 1,
+    "max_boost_psi": 18.0,
+    "turbo_lag_seconds": 1.2,
+    "sc_ratio": 0.0,
+
+    "gear_ratios": [3.285, 1.894, 1.275, 1.0, 0.783, 0.652],
+    "final_drive_ratio": 3.769,
+    "tire_radius_m": 0.33,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.8,
+    "crackle_rpm_threshold": 3000,
+    "overrun_fuel_cut_delay_ms": 50,
+    "crackle_sample_set": "hard",
+
+    "exhaust_position_rear_m": 2.0,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.5
+}

@@ -1,0 +1,46 @@
+{
+    "name": "V6 NA (VQ35DE)",
+    "cylinder_count": 6,
+    "displacement_cc": 3498,
+    "bore_mm": 95.5,
+    "stroke_mm": 81.4,
+    "compression_ratio": 10.3,
+
+    "redline_rpm": 7500,
+    "idle_rpm": 750,
+    "peak_torque_nm": 363,
+    "peak_torque_rpm": 4800,
+    "peak_hp": 300,
+    "peak_hp_rpm": 6400,
+
+    "bank_angle_deg": 60.0,
+    "firing_angles_deg": [0, 120, 240, 360, 480, 600],
+    "firing_order": [1, 2, 3, 4, 5, 6],
+
+    "exhaust_volume": 0.75,
+    "intake_volume": 0.5,
+    "mechanical_noise": 0.25,
+    "impulse_response_file": "assets/impulse_responses/procedural/sports_exhaust.wav",
+
+    "is_diesel": false,
+    "combustion_noise": 0.5,
+
+    "forced_induction_type": 0,
+    "max_boost_psi": 0.0,
+    "turbo_lag_seconds": 0.0,
+    "sc_ratio": 0.0,
+
+    "gear_ratios": [3.794, 2.324, 1.624, 1.271, 1.0, 0.794],
+    "final_drive_ratio": 3.538,
+    "tire_radius_m": 0.33,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.3,
+    "crackle_rpm_threshold": 3500,
+    "overrun_fuel_cut_delay_ms": 50,
+    "crackle_sample_set": "soft",
+
+    "exhaust_position_rear_m": 2.0,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.5
+}

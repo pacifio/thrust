@@ -1,0 +1,46 @@
+{
+    "name": "Diesel V8 (5.9L Cummins)",
+    "cylinder_count": 8,
+    "displacement_cc": 5883,
+    "bore_mm": 102.0,
+    "stroke_mm": 90.0,
+    "compression_ratio": 16.3,
+
+    "redline_rpm": 4500,
+    "idle_rpm": 650,
+    "peak_torque_nm": 890,
+    "peak_torque_rpm": 1600,
+    "peak_hp": 325,
+    "peak_hp_rpm": 2900,
+
+    "bank_angle_deg": 90.0,
+    "firing_angles_deg": [0, 90, 180, 270, 360, 450, 540, 630],
+    "firing_order": [1, 8, 4, 3, 6, 5, 7, 2],
+
+    "exhaust_volume": 0.8,
+    "intake_volume": 0.3,
+    "mechanical_noise": 0.5,
+    "impulse_response_file": "assets/impulse_responses/procedural/stock_muffled.wav",
+
+    "is_diesel": true,
+    "combustion_noise": 0.7,
+
+    "forced_induction_type": 1,
+    "max_boost_psi": 30.0,
+    "turbo_lag_seconds": 1.5,
+    "sc_ratio": 0.0,
+
+    "gear_ratios": [5.63, 3.38, 2.04, 1.39, 1.0, 0.73],
+    "final_drive_ratio": 3.73,
+    "tire_radius_m": 0.41,
+    "straight_cut_gears": false,
+
+    "crackle_propensity": 0.1,
+    "crackle_rpm_threshold": 2000,
+    "overrun_fuel_cut_delay_ms": 80,
+    "crackle_sample_set": "soft",
+
+    "exhaust_position_rear_m": 2.5,
+    "exhaust_position_lateral_m": 0.3,
+    "intake_position_front_m": 1.5
+}
